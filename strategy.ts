@@ -17,6 +17,9 @@
 //   * over the last DOM_WINDOW trades, buy-side SOL volume beats
 //     sell-side SOL volume by DOM_NUM / DOM_DEN, with at least
 //     DOM_MIN_BUYS buys in the window. A spike driven by sellers skips.
+//     (DOM_MIN_BUYS revised 6 -> 8 in-session: local sim mean
+//     +1.069 -> +1.089 SOL, worst fail draw +1.041 -> +1.062, 2
+//     marginal coins filtered out, 26 coins still above the 20 guardrail.)
 //   * the harness size cap for the mint allows at least MIN_BUY_SOL.
 //   * one entry per mint, STAKE_SOL per entry, at most MAX_POSITIONS open.
 //
@@ -89,7 +92,7 @@ export const DEFAULT_PARAMS: Params = {
   fastTrades: 25,
   refTrade: 4,
   domWindow: 12,
-  domMinBuys: 6,
+  domMinBuys: 8,
   domRatioNum: 6,
   domRatioDen: 5,
   minBuySol: 0.05,

@@ -12,7 +12,7 @@ minority rips upward almost immediately. The bot only buys a coin that
 - jumps to 1.9x its price at its 4th trade, within 25 trades of that
   trade (a slow grind to the same level never buys), and
 - shows buyer dominance over its last 12 trades (buy SOL volume beats
-  sell SOL volume 1.2x, at least 6 buys).
+  sell SOL volume 1.2x, at least 8 buys).
 
 One entry per mint, 0.5 SOL per entry, at most 5 positions open.
 
